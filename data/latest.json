@@ -157,7 +157,7 @@
   },
   {
     "fullName": "Benjamin Örn",
-    "growth": 0
+    "growth": 4000
   },
   {
     "fullName": "Benjamin Tahirovic",
@@ -185,7 +185,7 @@
   },
   {
     "fullName": "Callum McCowatt",
-    "growth": 0
+    "growth": -4000
   },
   {
     "fullName": "Casper 'Dani' Winther",
@@ -201,7 +201,7 @@
   },
   {
     "fullName": "Christian Storch",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Christian Vestergaard",
@@ -209,7 +209,7 @@
   },
   {
     "fullName": "Cyril Edudzi",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Dalton Wilkins",
@@ -221,7 +221,7 @@
   },
   {
     "fullName": "Daniel Høegh",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Daniel Ingi Johannesson",
@@ -229,7 +229,7 @@
   },
   {
     "fullName": "Daniel Leo Gretarsson",
-    "growth": 0
+    "growth": -4000
   },
   {
     "fullName": "Daniel Wass",
@@ -285,7 +285,7 @@
   },
   {
     "fullName": "Elies Mahmoud",
-    "growth": 0
+    "growth": 84000
   },
   {
     "fullName": "Emil Monrad",
@@ -297,7 +297,7 @@
   },
   {
     "fullName": "Eric Kahl",
-    "growth": 0
+    "growth": 32000
   },
   {
     "fullName": "Ernest Agyiri",
@@ -313,7 +313,7 @@
   },
   {
     "fullName": "Felix Sommer",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Fiete Arp",
@@ -345,7 +345,7 @@
   },
   {
     "fullName": "Frederik Emmery",
-    "growth": 0
+    "growth": 6000
   },
   {
     "fullName": "Frederik Gytkjær",
@@ -353,11 +353,11 @@
   },
   {
     "fullName": "Frederik Lauenborg",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Frederik Tingager",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Gabriel Pereira",
@@ -373,7 +373,7 @@
   },
   {
     "fullName": "Gift Links",
-    "growth": 0
+    "growth": 32000
   },
   {
     "fullName": "Graham Ankamafio",
@@ -425,7 +425,7 @@
   },
   {
     "fullName": "Jacob Andersen",
-    "growth": 0
+    "growth": -4000
   },
   {
     "fullName": "Jakob Bonde",
@@ -437,7 +437,7 @@
   },
   {
     "fullName": "James Bogere",
-    "growth": 0
+    "growth": 192000
   },
   {
     "fullName": "James Gomez",
@@ -445,11 +445,11 @@
   },
   {
     "fullName": "Janni Serra",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Jannich Storch",
-    "growth": 0
+    "growth": 21000
   },
   {
     "fullName": "Jay-Roy Grot",
@@ -469,7 +469,7 @@
   },
   {
     "fullName": "Jesper Hansen",
-    "growth": 0
+    "growth": 26000
   },
   {
     "fullName": "John Batigi",
@@ -477,7 +477,7 @@
   },
   {
     "fullName": "John Björkengren",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Jona Niemiec",
@@ -545,11 +545,11 @@
   },
   {
     "fullName": "Kevin Yakob",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Kristian Arnstad",
-    "growth": 0
+    "growth": 96000
   },
   {
     "fullName": "Kristian Kirkegaard",
@@ -573,7 +573,7 @@
   },
   {
     "fullName": "Laurits Raun Pedersen",
-    "growth": 0
+    "growth": -4000
   },
   {
     "fullName": "Levy Nene",
@@ -589,7 +589,7 @@
   },
   {
     "fullName": "Lucas Lissens",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Lucas Lund Pedersen",
@@ -621,7 +621,7 @@
   },
   {
     "fullName": "Mads Hedenstad",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Mads Larsen",
@@ -633,7 +633,7 @@
   },
   {
     "fullName": "Mads Søndergaard Nielsen",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Magnus Andersen",
@@ -641,7 +641,7 @@
   },
   {
     "fullName": "Magnus Knudsen",
-    "growth": 0
+    "growth": 66000
   },
   {
     "fullName": "Magnus Mattsson",
@@ -697,7 +697,7 @@
   },
   {
     "fullName": "Markus Solbakken",
-    "growth": 0
+    "growth": 32000
   },
   {
     "fullName": "Markus Walker",
@@ -705,7 +705,7 @@
   },
   {
     "fullName": "Martin Andre Sjølstad",
-    "growth": 0
+    "growth": 199000
   },
   {
     "fullName": "Martin Erlic",
@@ -721,7 +721,7 @@
   },
   {
     "fullName": "Mathias Greve",
-    "growth": 0
+    "growth": 16000
   },
   {
     "fullName": "Mathias Hebo Rasmussen",
@@ -769,7 +769,7 @@
   },
   {
     "fullName": "Mert Demirci",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Mihajlo Ivancevic",
@@ -781,7 +781,7 @@
   },
   {
     "fullName": "Mike Themsen",
-    "growth": 0
+    "growth": 174000
   },
   {
     "fullName": "Mikel Gogorza",
@@ -837,7 +837,7 @@
   },
   {
     "fullName": "Nicolai Poulsen",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Nicolai Vallys",
@@ -849,7 +849,7 @@
   },
   {
     "fullName": "Nikolas Dyhr",
-    "growth": 0
+    "growth": 16000
   },
   {
     "fullName": "Noah Ganaus",
@@ -881,7 +881,7 @@
   },
   {
     "fullName": "Oliver Jones",
-    "growth": 0
+    "growth": 16000
   },
   {
     "fullName": "Oliver Ross",
@@ -909,7 +909,7 @@
   },
   {
     "fullName": "Oskar Haugstrup",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Oskar Snorre",
@@ -929,7 +929,7 @@
   },
   {
     "fullName": "Ousseynou Fall Seck",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Ovie Ejeheri",
@@ -957,7 +957,7 @@
   },
   {
     "fullName": "Paul Izzo",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Pedro Bravo",
@@ -993,7 +993,7 @@
   },
   {
     "fullName": "Rasmus Carstensen",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Rasmus Falk Jensen",
@@ -1037,7 +1037,7 @@
   },
   {
     "fullName": "Sabil Osman Hansen",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Sami Jalal Karchoud",
@@ -1053,7 +1053,7 @@
   },
   {
     "fullName": "Sebastian Jørgensen",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Sebastian Larsen",
@@ -1077,7 +1077,7 @@
   },
   {
     "fullName": "Simon Stüker",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Simon Wæver",
@@ -1097,7 +1097,7 @@
   },
   {
     "fullName": "Stefen Tchamche",
-    "growth": 0
+    "growth": 151000
   },
   {
     "fullName": "Stephen Acquah",
@@ -1129,7 +1129,7 @@
   },
   {
     "fullName": "Tobias Bech Kristensen",
-    "growth": 0
+    "growth": 26000
   },
   {
     "fullName": "Tobias Klysner",
@@ -1137,7 +1137,7 @@
   },
   {
     "fullName": "Tobias Mølgaard",
-    "growth": 0
+    "growth": 16000
   },
   {
     "fullName": "Tobias Salquist",
@@ -1153,7 +1153,7 @@
   },
   {
     "fullName": "Tomas Oli Kristjansson",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Valdemar Byskov Andreasen",
@@ -1201,11 +1201,11 @@
   },
   {
     "fullName": "Warren Caddy",
-    "growth": 0
+    "growth": 4000
   },
   {
     "fullName": "Wessel Dammers",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "William Clem",
@@ -1253,11 +1253,11 @@
   },
   {
     "fullName": "Zander Grantzau",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Hector Lux",
-    "growth": 0
+    "growth": -16000
   },
   {
     "fullName": "Daniel Freyr Kristjansson",
@@ -1277,11 +1277,11 @@
   },
   {
     "fullName": "Luka Callø",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Youssouph Badji",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Richmond Gyamfi",
@@ -1373,7 +1373,7 @@
   },
   {
     "fullName": "Mikael Anderson",
-    "growth": 0
+    "growth": 22000
   },
   {
     "fullName": "Mohamed Iyadh Riahi",
@@ -1381,7 +1381,7 @@
   },
   {
     "fullName": "Mohamed Sankoh",
-    "growth": 0
+    "growth": 44000
   },
   {
     "fullName": "Jimi Tauriainen",
@@ -1397,7 +1397,7 @@
   },
   {
     "fullName": "Jens Jønsson",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Friday Etim",
@@ -1445,7 +1445,7 @@
   },
   {
     "fullName": "Kasper Junker",
-    "growth": 0
+    "growth": 4000
   },
   {
     "fullName": "Ulrik Yttergård Jenssen",
@@ -1481,7 +1481,7 @@
   },
   {
     "fullName": "Mouhammade Camara",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Davíd Helgi Aronsson",
@@ -1513,11 +1513,11 @@
   },
   {
     "fullName": "Hamuza Sengooba",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Colin Rösler",
-    "growth": 0
+    "growth": 26000
   },
   {
     "fullName": "Akos Markgraf",
@@ -1589,7 +1589,7 @@
   },
   {
     "fullName": "Axel Henriksson",
-    "growth": 0
+    "growth": -5000
   },
   {
     "fullName": "Matej Tuka",
@@ -1601,11 +1601,11 @@
   },
   {
     "fullName": "Amady Camara",
-    "growth": 0
+    "growth": 4000
   },
   {
     "fullName": "Nikolai Hopland",
-    "growth": 0
+    "growth": 16000
   },
   {
     "fullName": "Maher Carrizo",
@@ -1742,5 +1742,9 @@
   {
     "fullName": "Nemanja Nedic",
     "growth": 0
+  },
+  {
+    "fullName": "Albert Yaz Ates",
+    "growth": 4000
   }
 ]
