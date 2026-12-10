@@ -2,8 +2,8 @@ foundPlayers=437
 usedUrl=https://www.holdet.dk/da/season/super-manager-fall-2026/soccer/statistics
 status=200
 contentType=text/html; charset=utf-8
-bodyLen=960982
-ts=2026-12-09T14:14:30.283Z
+bodyLen=960418
+ts=2026-12-10T05:28:05.608Z
 
 Forsoeg:
-  https://www.holdet.dk/da/season/super-manager-fall-2026/soccer/statistics [*/*] -> status=200 bytes=960982 spillere=437
+  https://www.holdet.dk/da/season/super-manager-fall-2026/soccer/statistics [*/*] -> status=200 bytes=960418 spillere=437
